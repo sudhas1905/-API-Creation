@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "zdweZ3Z/eDQSZNvCNJyFxZbDhfBc++FdCuy0RdPVEMU=",
+  "Source": "WebApplicationApi",
+  "BasePath": "_content/WebApplicationApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
